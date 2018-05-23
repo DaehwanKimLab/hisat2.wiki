@@ -1,0 +1,1 @@
+[Manual](https://ccb.jhu.edu/software/hisat2/manual.shtml)
