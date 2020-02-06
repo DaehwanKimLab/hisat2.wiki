@@ -1,1 +1,1 @@
-[Manual](https://ccb.jhu.edu/software/hisat2/manual.shtml)
+[Manual](https://daehwankimlab.github.io/hisat2/manual/)
